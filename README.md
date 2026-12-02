@@ -3,7 +3,7 @@
 An interactive Business Intelligence web application built with **Streamlit** and **Plotly** to monitor retail revenue, profitability, discount erosion, and regional category performance.
 
 ## 🔗 Live Application
-- **Live Public URL:** `[PASTE_YOUR_STREAMLIT_CLOUD_URL_HERE]`
+- **Live Public URL:** `[https://executive-bi-dashboard-befzwuslqjlx7xqmchkrnr.streamlit.app/]`
 
 ---
 
